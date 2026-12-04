@@ -1,0 +1,2 @@
+e0726941afd8f22f67f1ae9c23e06fae549fd55ee6b28c22d5b04a0c318f1653  OccupancyThermalWorkspace.exe
+b7fb0d55a2d1727b96f9abf5d132a13d1b4119c0c81200554498ee0470549b5e  OccupancyThermalWorkspace-source.zip

@@ -1,0 +1,22 @@
+Occupancy Thermal Workspace dependency and model provenance
+
+The project license applies to its original code. Dependencies retain their own
+licenses; the project license does not replace those licenses.
+
+The application bundles ONNX Runtime Web, Pyodide (including NumPy and Pillow),
+fflate, pywebview, Python, NumPy, OpenCV, pygrabber, comtypes and pythonnet.
+Their license/notices are preserved in the executable and source bundle.
+
+The self-contained edition also embeds the Microsoft WebView2 Fixed Version
+Runtime, 158.0.4370.61 x64, obtained from Microsoft and verified by Authenticode.
+It is governed by Microsoft's WebView2 distribution terms, not the project's
+license. Runtime provenance and hashes are recorded in webview2-runtime.json.
+https://developer.microsoft.com/en-us/microsoft-edge/webview2/
+https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution
+
+The v5 model was exported using Ultralytics 8.4.125. Its upstream AGPL-3.0
+license is supplied in licenses/Ultralytics-LICENSE.txt. The model and original
+project source are available at:
+https://github.com/Haneef-Rahman/Occupancy-Detection-Program
+Pinned model/source commit: 844990ddef9d2fc3e1413242ea2555238676924c
+Desktop source and build scripts accompany this release.

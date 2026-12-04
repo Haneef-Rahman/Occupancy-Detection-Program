@@ -1,5 +1,22 @@
 # FLUXNET thermal capture — Windows
 
+## Standalone desktop workspace
+
+[Download the Windows public edition (v1.2.0)](https://github.com/Haneef-Rahman/Occupancy-Detection-Program/releases/tag/thermal-windows-v1.2.0). The 422 MB EXE includes
+Python, the browser runtime, v5 model and tracking code. No setup scripts or
+separate companion are needed. **No prerecorded captures are included**; open
+Simulator and import your own local capture folder. The source ZIP, checksums,
+notices and verification report are available with the release.
+
+The compact base application was tested on Windows 11. The public edition
+preserves the compiled Windows code and was verified with archive integrity
+checks and local headless Chromium inference/replay tests. See the
+[verification report](OccupancyThermalWorkspace-VERIFICATION.json) for details.
+
+The binary is distributed through GitHub Releases rather than committed to Git.
+
+## Original capture scripts
+
 Hi Adrian. This folder is everything you need to record captures on your
 machine that drop straight into the project alongside the Mac ones. You should
 never need to touch anything outside this folder.
