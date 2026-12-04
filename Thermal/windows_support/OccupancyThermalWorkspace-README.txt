@@ -1,6 +1,6 @@
 Occupancy Thermal Workspace — Windows desktop edition
 
-Version 1.2.0 — self-contained public edition
+Version 1.2.1 — self-contained public edition
 
 Run OccupancyThermalWorkspace.exe on 64-bit Windows. Python, the current
 workspace UI, v5 model and tracking modules are bundled.
@@ -9,6 +9,8 @@ There is no repository clone, browser tab or separate Lepton companion to set up
 Simulator: import a local thermal capture folder; no prerecorded captures are included.
 Launcher: plug in an identified PureThermal/Lepton and click Connect Lepton.
 The integrated webcam and generic/default camera are never fallback inputs.
+Native discovery uses both the product name and the official PureThermal USB
+hardware ID. Refresh USB devices shows the recognized camera before connecting.
 Native thermal input uses the existing TLinear 0.01 kelvin/count contract.
 Frames containing invalid zero absolute-temperature counts are discarded;
 startup retries them, and a persistent invalid stream times out.

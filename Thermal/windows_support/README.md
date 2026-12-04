@@ -2,18 +2,22 @@
 
 ## Standalone desktop workspace
 
-[Download the Windows public edition (v1.2.0)](https://github.com/Haneef-Rahman/Occupancy-Detection-Program/releases/tag/thermal-windows-v1.2.0). The 422 MB EXE includes
+[Download the Windows public edition (v1.2.1)](https://github.com/Haneef-Rahman/Occupancy-Detection-Program/releases/tag/thermal-windows-v1.2.1). This 422 MB EXE includes
 Python, the browser runtime, v5 model and tracking code. No setup scripts or
 separate companion are needed. **No prerecorded captures are included**; open
-Simulator and import your own local capture folder. The source ZIP, checksums,
-notices and verification report are available with the release.
+Simulator and import your own thermal capture folder.
 
-The compact base application was tested on Windows 11. The public edition
-preserves the compiled Windows code and was verified with archive integrity
-checks and local headless Chromium inference/replay tests. See the
-[verification report](OccupancyThermalWorkspace-VERIFICATION.json) for details.
+For live capture, plug in the PureThermal / Lepton, open Launcher → Connect
+Lepton, leave Native USB selected, and click Connect Lepton. The dialog now
+checks native Windows USB device identity, including recognized PureThermal
+hardware reported with a generic camera name. Refresh USB devices if you
+reconnect the cable. If Windows does not expose the camera, also check
+Settings → Privacy & security → Camera → Let desktop apps access your camera.
+No unidentified/default camera is opened.
 
-The binary is distributed through GitHub Releases rather than committed to Git.
+The packaged public edition passed replay and live Lepton tests on Windows 11.
+See the [verification report](OccupancyThermalWorkspace-VERIFICATION.json).
+The binary, source ZIP, checksums and notices are available through GitHub Releases.
 
 ## Original capture scripts
 
