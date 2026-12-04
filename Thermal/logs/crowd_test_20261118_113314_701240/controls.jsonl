@@ -1,0 +1,4 @@
+{"action": "slider/conf", "frame": 228, "conf": 0.197, "search_conf": 0.05, "policy": "auto", "palette": 0, "contrast": 0}
+{"action": "2", "frame": 444, "conf": 0.197, "search_conf": 0.05, "policy": "precise", "palette": 0, "contrast": 0}
+{"action": "slider/conf", "frame": 1516, "conf": 0.173, "search_conf": 0.05, "policy": "precise", "palette": 0, "contrast": 0}
+{"action": "slider/conf", "frame": 1610, "conf": 0.136, "search_conf": 0.05, "policy": "precise", "palette": 0, "contrast": 0}
