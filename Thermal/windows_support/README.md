@@ -19,6 +19,10 @@ The packaged public edition passed replay and live Lepton tests on Windows 11.
 See the [verification report](OccupancyThermalWorkspace-VERIFICATION.json).
 The binary, source ZIP, checksums and notices are available through GitHub Releases.
 
+## Fly Gate Baseline
+
+[Fly Gate Baseline](fly-gate-baseline/README.md) is a native Windows reviewer for recorded thermal captures. It supports interval counts, manual omega boxes, equipment labels and optional CUDA replay with a synchronized activity history and sliceable FlyWire anatomy.
+
 ## Original capture scripts
 
 Hi Adrian. This folder is everything you need to record captures on your
