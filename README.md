@@ -4,7 +4,7 @@ A privacy-oriented occupancy research platform using a radiometric thermal camer
 
 [Open the public thermal workspace](https://occupancy-thermal-workspace.adeptllama25.chatgpt.site/) · [Download the Windows desktop release](https://github.com/Haneef-Rahman/Occupancy-Detection-Program/releases/tag/thermal-windows-v1.2.1) · [Thermal model v5](Thermal/models/v5/best.pt)
 
-![Thermal simulator running a real saved recording](docs/current/web-simulator.png)
+![Thermal simulator running a real saved recording](docs/current/web-simulator.gif)
 
 *Actual browser workspace, replaying capture 100844 with the thermal v5 detector, Faster K, occupancy history and heat diagnostics. The plotted counts are model outputs, not annotated ground truth.*
 

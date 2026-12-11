@@ -22,6 +22,7 @@ The hosted renderer and Windows release bundle include a later heat/tracker revi
 |---|---|
 | `native-launcher.png` | `integrated_launcher_v2.py`, replay of capture 100844, forced Faster K on CPU. |
 | `native-simulator.png` | Native `tracking_simulator.py` / `launcher_desktop.py` interface, actual replay of 120141 using Auto routing. Native heat values are old-definition diagnostic values. |
+| `web-simulator.gif` | Loop of 52 consecutive offline UI renderings (frames 67–118 of capture 100844, 120 ms each); no camera or desktop screen recording. |
 | `web-launcher.png`, `web-simulator.png` | Actual browser renderer from the saved public deployment distribution, opened locally; Launcher disconnected, Simulator playing 100844. |
 | `local-web-simulator.png` | `web_workspace.py`, temporary source root, replay of 132447. |
 | `windows-desktop.png` | Actual 1.2.1 public Windows executable, started on the Windows research PC and photographed at the application-window level, without opening a camera. |
