@@ -1,0 +1,185 @@
+{
+  "date": "2026-10-23",
+  "host": "Apple M4",
+  "node": "v24.21.0",
+  "runtime": "Actual ONNX Runtime Web CPU/WASM, one thread; actual Pyodide NumPy/Python; CLI without browser UI",
+  "method": "First 32 consecutive frames from each of 100844, 143233 and 150401. One actual base inference per frame supplies identical detections to both forced modes; weak full-frame proposals are filtered inside issued recovery circles; no additional model calls. Rendering and replay waits are excluded. Counterbalanced tracker execution order. 2 warm-up inference calls excluded. No cache/network/UI/replay wait in compute_ms. Not a browser end-to-end FPS measurement.",
+  "defaults": {
+    "heat": {
+      "low_c": 28,
+      "high_c": 37,
+      "near_weight": 1,
+      "far_weight": 3,
+      "power": 1,
+      "area": 400,
+      "a": 0.2,
+      "b": 0.8,
+      "warmup_s": 5,
+      "switch_window_s": 30,
+      "max_precise_entries": 1
+    },
+    "tracker": {
+      "recovery_seconds": 2,
+      "max_speed": 30,
+      "max_accel": 100,
+      "max_radius": 14,
+      "jitter": 2,
+      "mahalanobis_limit": 9.21,
+      "size_ratio": 1.8,
+      "ambiguity_margin": 0.15,
+      "min_hits": 2,
+      "recovery_hits": 2,
+      "edge_margin": 5,
+      "low_conf": 0.05,
+      "max_rois": 6
+    },
+    "detection": {
+      "conf": 0.25,
+      "low_conf": 0.05
+    },
+    "display": {
+      "palette": "inferno",
+      "contrast": 1,
+      "flags": {
+        "circles": false,
+        "boxes": true,
+        "ids": true,
+        "raw": true
+      }
+    }
+  },
+  "groups": {
+    "precise": {
+      "frames": 96,
+      "base_detections": {
+        "mean": 18.604166666666668,
+        "median": 14,
+        "p95": 33,
+        "min": 6,
+        "max": 34
+      },
+      "base_ms": {
+        "mean": 243.87058897916677,
+        "median": 243.65537500000028,
+        "p95": 245.75574999999844,
+        "min": 241.3942079999979,
+        "max": 246.04683399999885
+      },
+      "recovery_passes": {
+        "mean": 0,
+        "median": 0,
+        "p95": 0,
+        "min": 0,
+        "max": 0
+      },
+      "recovery_ms": {
+        "mean": 0.0014847916668780197,
+        "median": 0.0010000000002037268,
+        "p95": 0.00287499999967622,
+        "min": 0.0003329999999550637,
+        "max": 0.04108300000007148
+      },
+      "tracking_reported_ms": {
+        "mean": 1.6489695937499105,
+        "median": 0.9812090000025364,
+        "p95": 3.3530010000006882,
+        "min": 0.462749999998735,
+        "max": 4.321167999999709
+      },
+      "python_bridge_and_tracking_ms": {
+        "mean": 3.249759604166878,
+        "median": 2.2107909999976982,
+        "p95": 7.078167000000121,
+        "min": 1.009874999999738,
+        "max": 9.891208000000006
+      },
+      "compute_ms": {
+        "mean": 247.12202044791692,
+        "median": 246.33458400000382,
+        "p95": 251.675709000001,
+        "min": 243.40220799999952,
+        "max": 255.22479199999907
+      },
+      "total_recovery_passes": 0
+    },
+    "faster": {
+      "frames": 96,
+      "base_detections": {
+        "mean": 18.604166666666668,
+        "median": 14,
+        "p95": 33,
+        "min": 6,
+        "max": 34
+      },
+      "base_ms": {
+        "mean": 243.87058897916677,
+        "median": 243.65537500000028,
+        "p95": 245.75574999999844,
+        "min": 241.3942079999979,
+        "max": 246.04683399999885
+      },
+      "recovery_passes": {
+        "mean": 0,
+        "median": 0,
+        "p95": 0,
+        "min": 0,
+        "max": 0
+      },
+      "recovery_ms": {
+        "mean": 0.006628374999768501,
+        "median": 0.0049589999980526045,
+        "p95": 0.012416000000484928,
+        "min": 0.0003749999996216502,
+        "max": 0.08391600000004473
+      },
+      "tracking_reported_ms": {
+        "mean": 4.491443572916573,
+        "median": 3.3651670000018896,
+        "p95": 8.465582999999555,
+        "min": 0.2785000000002924,
+        "max": 15.639917000000114
+      },
+      "python_bridge_and_tracking_ms": {
+        "mean": 6.136047906249999,
+        "median": 4.659916000000521,
+        "p95": 11.052208999999948,
+        "min": 0.8367920000000595,
+        "max": 18.736958999999842
+      },
+      "compute_ms": {
+        "mean": 250.01344108333333,
+        "median": 248.50587499999892,
+        "p95": 256.22333400000025,
+        "min": 244.1213749999988,
+        "max": 262.90383399999973
+      },
+      "total_recovery_passes": 0
+    }
+  },
+  "by_recovery_passes": {
+    "0": {
+      "frames": 96,
+      "compute_ms": {
+        "mean": 250.01344108333333,
+        "median": 248.50587499999892,
+        "p95": 256.22333400000025,
+        "min": 244.1213749999988,
+        "max": 262.90383399999973
+      },
+      "tracking_ms": {
+        "mean": 4.491443572916573,
+        "median": 3.3651670000018896,
+        "p95": 8.465582999999555,
+        "min": 0.2785000000002924,
+        "max": 15.639917000000114
+      },
+      "recovery_ms": {
+        "mean": 0.006628374999768501,
+        "median": 0.0049589999980526045,
+        "p95": 0.012416000000484928,
+        "min": 0.0003749999996216502,
+        "max": 0.08391600000004473
+      }
+    }
+  }
+}

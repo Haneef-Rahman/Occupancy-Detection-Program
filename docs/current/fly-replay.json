@@ -1,0 +1,76 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "device": "cuda:0",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "ultralytics": "8.4.125",
+  "weights_sha256": "6cfc98ccf80de43f99e76fb96d5bd64331ce65422261c1e4442ae905280fd152",
+  "gate_sha256": "a33683e8e5bfdadabffa43cb4ebbd434b60a7264eee4a445bf8dc4cb7b5f7a1d",
+  "projection_sha256": "677ea4686bf7ae5847d4782aa6a9e8c8ab3c9338d16eadfec23cdeaf1a863fe0",
+  "normal_confidence": 0.25,
+  "recovery_confidence": 0.05,
+  "tracker_policy": "auto",
+  "batch_size": 16,
+  "gate_checkpoint": "v0 trained on synthetic data",
+  "captures": [
+    {
+      "capture": "152054",
+      "frames": 373,
+      "seconds": 1.777,
+      "base_batch_seconds": 1.556,
+      "tracker_modes": {
+        "precise": 373
+      }
+    },
+    {
+      "capture": "141503",
+      "frames": 1095,
+      "seconds": 5.002,
+      "base_batch_seconds": 2.677,
+      "tracker_modes": {
+        "precise": 845,
+        "faster": 250
+      }
+    },
+    {
+      "capture": "132447",
+      "frames": 383,
+      "seconds": 1.749,
+      "base_batch_seconds": 0.944,
+      "tracker_modes": {
+        "precise": 139,
+        "faster": 244
+      }
+    },
+    {
+      "capture": "120141",
+      "frames": 521,
+      "seconds": 2.02,
+      "base_batch_seconds": 1.285,
+      "tracker_modes": {
+        "faster": 468,
+        "precise": 53
+      }
+    },
+    {
+      "capture": "150401",
+      "frames": 978,
+      "seconds": 9.291,
+      "base_batch_seconds": 2.533,
+      "tracker_modes": {
+        "faster": 978
+      }
+    },
+    {
+      "capture": "115311",
+      "frames": 537,
+      "seconds": 1.41,
+      "base_batch_seconds": 1.144,
+      "tracker_modes": {
+        "precise": 537
+      }
+    }
+  ],
+  "seconds": 21.28,
+  "cuda_peak_allocated_mib": 380.67
+}

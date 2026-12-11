@@ -1,0 +1,264 @@
+{
+  "training_method": "contextual bandit with sampled-action policy gradients",
+  "data": "synthetic thermal/tracker packets and synthetic independent count truth",
+  "design": {
+    "train": [
+      480,
+      62101
+    ],
+    "validation": [
+      100,
+      62102
+    ],
+    "nominal": [
+      120,
+      62103
+    ],
+    "shifted": [
+      120,
+      62104
+    ]
+  },
+  "frames_per_episode": 84,
+  "rate_hz": 8,
+  "review_cost": 0.35,
+  "assumed_review_residual": 0.2,
+  "results": {
+    "fly_visual": [
+      {
+        "policy_seed": 91,
+        "training_rewards": [
+          -0.451285,
+          -0.44062,
+          -0.435818,
+          -0.429992,
+          -0.433087,
+          -0.431801
+        ],
+        "tests": {
+          "nominal": {
+            "reward": -0.409201,
+            "review_rate": 0.533829,
+            "count_error_prevalence": 0.470734,
+            "review_recall_when_count_wrong": 0.743098,
+            "review_rate_when_count_correct": 0.347704
+          },
+          "shifted": {
+            "reward": -0.521334,
+            "review_rate": 0.74752,
+            "count_error_prevalence": 0.591468,
+            "review_recall_when_count_wrong": 0.814156,
+            "review_rate_when_count_correct": 0.651044
+          }
+        }
+      },
+      {
+        "policy_seed": 92,
+        "training_rewards": [
+          -0.449731,
+          -0.44178,
+          -0.437387,
+          -0.435914,
+          -0.432271,
+          -0.433767
+        ],
+        "tests": {
+          "nominal": {
+            "reward": -0.413423,
+            "review_rate": 0.564484,
+            "count_error_prevalence": 0.470734,
+            "review_recall_when_count_wrong": 0.75785,
+            "review_rate_when_count_correct": 0.392502
+          },
+          "shifted": {
+            "reward": -0.523566,
+            "review_rate": 0.763194,
+            "count_error_prevalence": 0.591468,
+            "review_recall_when_count_wrong": 0.819356,
+            "review_rate_when_count_correct": 0.681884
+          }
+        }
+      },
+      {
+        "policy_seed": 93,
+        "training_rewards": [
+          -0.447894,
+          -0.441661,
+          -0.434015,
+          -0.435622,
+          -0.433661,
+          -0.434673
+        ],
+        "tests": {
+          "nominal": {
+            "reward": -0.41436,
+            "review_rate": 0.562401,
+            "count_error_prevalence": 0.470734,
+            "review_recall_when_count_wrong": 0.754478,
+            "review_rate_when_count_correct": 0.391565
+          },
+          "shifted": {
+            "reward": -0.525169,
+            "review_rate": 0.755754,
+            "count_error_prevalence": 0.591468,
+            "review_recall_when_count_wrong": 0.812647,
+            "review_rate_when_count_correct": 0.673385
+          }
+        }
+      }
+    ],
+    "raw_grid": [
+      {
+        "policy_seed": 91,
+        "training_rewards": [
+          -0.463426,
+          -0.436539,
+          -0.430895,
+          -0.426057,
+          -0.427288,
+          -0.426264
+        ],
+        "tests": {
+          "nominal": {
+            "reward": -0.409494,
+            "review_rate": 0.562103,
+            "count_error_prevalence": 0.470734,
+            "review_recall_when_count_wrong": 0.768599,
+            "review_rate_when_count_correct": 0.378444
+          },
+          "shifted": {
+            "reward": -0.522024,
+            "review_rate": 0.769444,
+            "count_error_prevalence": 0.591468,
+            "review_recall_when_count_wrong": 0.828916,
+            "review_rate_when_count_correct": 0.683341
+          }
+        }
+      },
+      {
+        "policy_seed": 92,
+        "training_rewards": [
+          -0.461001,
+          -0.436585,
+          -0.431747,
+          -0.429707,
+          -0.42757,
+          -0.42813
+        ],
+        "tests": {
+          "nominal": {
+            "reward": -0.411329,
+            "review_rate": 0.553968,
+            "count_error_prevalence": 0.470734,
+            "review_recall_when_count_wrong": 0.755954,
+            "review_rate_when_count_correct": 0.374321
+          },
+          "shifted": {
+            "reward": -0.523795,
+            "review_rate": 0.761806,
+            "count_error_prevalence": 0.591468,
+            "review_recall_when_count_wrong": 0.822543,
+            "review_rate_when_count_correct": 0.673871
+          }
+        }
+      },
+      {
+        "policy_seed": 93,
+        "training_rewards": [
+          -0.459885,
+          -0.436775,
+          -0.42771,
+          -0.427101,
+          -0.424955,
+          -0.427702
+        ],
+        "tests": {
+          "nominal": {
+            "reward": -0.415188,
+            "review_rate": 0.546627,
+            "count_error_prevalence": 0.470734,
+            "review_recall_when_count_wrong": 0.742677,
+            "review_rate_when_count_correct": 0.372259
+          },
+          "shifted": {
+            "reward": -0.521339,
+            "review_rate": 0.757738,
+            "count_error_prevalence": 0.591468,
+            "review_recall_when_count_wrong": 0.822543,
+            "review_rate_when_count_correct": 0.663915
+          }
+        }
+      }
+    ]
+  },
+  "baselines": {
+    "nominal": {
+      "never_review": {
+        "reward": -0.597917,
+        "review_rate": 0.0,
+        "count_error_prevalence": 0.470734,
+        "review_recall_when_count_wrong": 0.0,
+        "review_rate_when_count_correct": 0.0
+      },
+      "always_review": {
+        "reward": -0.469583,
+        "review_rate": 1.0,
+        "count_error_prevalence": 0.470734,
+        "review_recall_when_count_wrong": 1.0,
+        "review_rate_when_count_correct": 1.0
+      },
+      "weak_tracks_rule": {
+        "reward": -0.469583,
+        "review_rate": 1.0,
+        "count_error_prevalence": 0.470734,
+        "review_recall_when_count_wrong": 1.0,
+        "review_rate_when_count_correct": 1.0
+      }
+    },
+    "shifted": {
+      "never_review": {
+        "reward": -0.804464,
+        "review_rate": 0.0,
+        "count_error_prevalence": 0.591468,
+        "review_recall_when_count_wrong": 0.0,
+        "review_rate_when_count_correct": 0.0
+      },
+      "always_review": {
+        "reward": -0.510893,
+        "review_rate": 1.0,
+        "count_error_prevalence": 0.591468,
+        "review_recall_when_count_wrong": 1.0,
+        "review_rate_when_count_correct": 1.0
+      },
+      "weak_tracks_rule": {
+        "reward": -0.510893,
+        "review_rate": 1.0,
+        "count_error_prevalence": 0.591468,
+        "review_recall_when_count_wrong": 1.0,
+        "review_rate_when_count_correct": 1.0
+      }
+    }
+  },
+  "paired_fly_minus_raw_grid": {
+    "nominal": {
+      "mean": -0.0003240777878090739,
+      "episode_bootstrap_95": [
+        -0.006463458901271224,
+        0.006169019697699696
+      ]
+    },
+    "shifted": {
+      "mean": -0.0009705712436698377,
+      "episode_bootstrap_95": [
+        -0.005518107500392944,
+        0.003806341154268012
+      ]
+    }
+  },
+  "policy_step_ms_windows_cpu": {
+    "median": 0.014199875295162201,
+    "p95": 0.01659989356994629
+  },
+  "checkpoint_streaming_check": "passed",
+  "experiment_duration_s": 1.654
+}

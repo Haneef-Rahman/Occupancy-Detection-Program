@@ -1,0 +1,46 @@
+{
+  "host": "Apple M4",
+  "runtime": "Actual ONNX Runtime Web CPU/WASM, one thread; actual Pyodide NumPy/Python; CLI without browser UI",
+  "frames_per_mode": 96,
+  "before_mean_ms": 1050.8687179895833,
+  "after_mean_ms": 250.01344108333333,
+  "speedup": 4.203248887084085,
+  "after_precise_mean_ms": 247.12202044791692,
+  "before_extra_model_passes": 313,
+  "after_extra_model_passes": 0,
+  "before_tracker_mean_ms": 8.761206968749947,
+  "after_tracker_mean_ms": 4.491443572916573,
+  "same_observation_tracker_parity": "96-frame scalar/batched state/ID/matching parity passed",
+  "recovery_output_comparison": {
+    "100844": {
+      "frames": 32,
+      "changed_observed_count_frames": 19,
+      "minimum_count_change": -1,
+      "maximum_count_change": 5,
+      "mean_count_change": 1.15625,
+      "base_detections_same": true
+    },
+    "143233": {
+      "frames": 32,
+      "changed_observed_count_frames": 19,
+      "minimum_count_change": 0,
+      "maximum_count_change": 4,
+      "mean_count_change": 1.25,
+      "base_detections_same": true
+    },
+    "150401": {
+      "frames": 32,
+      "changed_observed_count_frames": 0,
+      "minimum_count_change": 0,
+      "maximum_count_change": 0,
+      "mean_count_change": 0.0,
+      "base_detections_same": true
+    }
+  },
+  "limitations": "CPU/WASM CLI measurement; excludes browser rendering and pacing; first 32 consecutive frames of each of three logs; no independently labelled occupancy ground truth. Shared full-frame recovery differs from previous magnified crop inference.",
+  "source_sha256": {
+    "dist/static/core.mjs": "44aa53b818dbcf9f05bd7d32e29c075568e2205b301c20f1382485c80938a2d2",
+    "dist/static/engine.js": "07680ac30e3ad5729713c1bd856a747a6c15003fd3c1618ed72a221df9dbef27",
+    "dist/python/faster_k.py": "0b7896e759ab70435c16341b88d728e76642d968d35964882664ad669c0d070e"
+  }
+}
